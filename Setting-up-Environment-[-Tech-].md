@@ -79,3 +79,76 @@ It would require you to edit moduleCommand.py.
 2. Find robot.connect(" ")
 3. Replace the text within the bracket with serial port
 4. Save the file and try running software by entering `python3 main.py`
+
+
+# Code Errors & FAQ
+
+
+Simpletrons - Error Code
+
+
+
+
+## \[#A1\] Could not find an Robot - is it plugged in or is serial number setup correct?
+
+Please check robot is turn on and the USB connection is properly connected to the computer.
+
+You can check if your robot connection to the computer is functional, on UNIX based system you can run below command into the terminal window to display connected devices.
+
+`lsusb`
+
+Example:
+
+On Windows, you can open Device Manager and under COMM Port should have
+
+Example:
+
+\[#A2\] Error Phrasing serial number, please submit issue on github
+
+Please submit a issue here :
+
+\[#A3 , #A5, #A6\] Running Debugging Mode
+
+Note: Ignore this error if you running headless/debugging mode, it just mean the robot is not connected to device and any command issued to robot will be not received.
+
+If you have any other error code, please refer to other error message readout for more specific help.
+
+
+## \[#A7\] Error reading usbSerial text file, please double check the file exist and value is entered within the brackets
+
+Please check “usbSerial.txt” text file in the root directory has serial number entered between the brackets.
+
+
+\[#A8\] Error Loading Database
+
+The software is having issue opening database, this can be caused by corrupted database or outdated SQL. Please run install script again to ensure correct version SQL is installed properly.
+
+If problem persist, you can restore database to original state. IT WILL MEAN any saved containers and configuration will be deleted.
+
+1\. `cd database && mv data.db data.db.old`
+
+2\. `cd ..`
+
+3\. Run `python3 main.py` in root directory of simpletrons to let software to re-create database. 
+
+Note: Between new version, you may require to delete this temporary database as new feature may require database restructure/additional. 
+
+## \[#K1\] Keyboard Input Not Accepted At this Stage
+
+Possible Issues: 
+1. Please select a containers and pipette to calibrate before moving the robot.
+2. Please confirm software is connection to robot (Please click on home button or load button below the control)
+
+## Pipette Calibration Error (Having issues moving plunger during calibration?) 
+
+1. To rule out if software is buggy, please note the demo/default workspace
+2. This usually due to incorrect setup of pipette for instance (invalid container name format for tip track/bin). You need to include location of well tip/bin (For example A2_tiprack-1000ul or B2_trash-box)
+
+
+## Limit Hit 
+
+This error is commonly occurs if you move the 
+
+To reset the robot, please click on robot drop down and click on "home printer" and you can go back to calibrate or run protocol. 
+
+Note: This should not occurs during protocol run unless you have setup the calibration incorrectly. If this happen, please re-run calibration of the containers.   
