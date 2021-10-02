@@ -32,7 +32,9 @@ This Guide is only applicable for setup running Raspberry Pi Os.
 
 ![](https://github.com/skydivercactus/simpletrons/blob/dev/docs/images/totermw_knKakcMXuV.png)
 
-4. Give it a few seconds to load the software you should see a few messages, if no errors occurs a window to open as shown in below photo. If that is all working you can move to next setup to setup workspace. 
+4. Give it a few seconds to load the software you should see a few messages, if no errors occurs a window should open as shown in below photo. If that is all working you can move to next setup to setup workspace. 
+
+![](https://github.com/skydivercactus/simpletrons/blob/dev/docs/images/python_YUwSVq3gs1.png)
 
 # Setup Workspace (Containers Setup)
 
@@ -41,6 +43,7 @@ This can editable by the tech within the `main.py` function.
 
 1. Using the drop down menu to select the container that is present on the workspace for you protocol. 
 
+![](https://github.com/skydivercactus/simpletrons/blob/dev/docs/images/python_DrG7P3BBdj.png)
 
 2. Once you have selected all the containers. Click on the save button to process to next setup to setup the pipette tab.
 
