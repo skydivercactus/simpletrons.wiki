@@ -34,14 +34,20 @@ This Guide is only applicable for setup running Raspberry Pi Os.
 
 4. Give it a few seconds to load the software you should see a few messages, if no errors occurs a window to open as shown in below photo. If that is all working you can move to next setup to setup workspace. 
 
-# Setup Workspace 
+# Setup Workspace (Containers Setup)
 
-Please Note: The current pre-load workspace is based off configuration below. This can editable within the `main.py` function. 
+Please Note: The current pre-load workspace is based off configuration below. 
+This can editable by the tech within the `main.py` function. 
+
+1. Using the drop down menu to select the container that is present on the workspace for you protocol. 
+
+
+2. Once you have selected all the containers. Click on the save button to process to next setup to setup the pipette tab.
 
 
 
 
-# Setup Pipette
+# Create Pipette (Pipette Setup)
 
 Please note: The default configuration of the pipette is below parameters with a tip rack and shared trash. If you setup varies please use the setup tool to create your custom pipette. If you are Tech, please refer to [ Default Pipette Setup ] to save your pipette parameters. 
 
