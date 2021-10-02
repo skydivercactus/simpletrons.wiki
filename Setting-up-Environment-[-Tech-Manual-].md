@@ -147,7 +147,7 @@ Possible Issues:
 
 ## Limit Hit 
 
-This error is commonly occurs if you move the 
+This error is commonly occurs if robot arm travel outside it limits during calibration or during a protocol run. 
 
 To reset the robot, please click on robot drop down and click on "home printer" and you can go back to calibrate or run protocol. 
 
