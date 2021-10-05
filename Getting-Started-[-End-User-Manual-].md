@@ -51,7 +51,7 @@ This can editable by the tech within the `main.py` function.
 
 
 # Create Pipette (Pipette Setup)
-After setting up workspace for you tip/trash rack. You need to setup this tip rack/trash if you wish to use pick up tip/return tip/trash tip options. 
+After setting up workspace for you tip/trash rack. You need to setup this tip a rack/trash if you wish to use pick up tip/return tip/trash tip options. 
 
 
 Please note: The default configuration of the pipette is below parameters with a tip rack and shared trash. If you setup varies please use the setup tool to create your custom pipette. If you are Tech, please refer to [ Default Pipette Setup ] to save your pipette parameters.
