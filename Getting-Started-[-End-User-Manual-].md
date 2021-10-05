@@ -86,10 +86,11 @@ Note: Calibration point is first well or tip on the rack, in most step should be
 
 2. Click on the home button to confirm robot is homed correctly.
 3. Click on gear icon to move to calibration point to check if software pre-programmed calibration point is correct. [Note: in graphic ui hint for difference between tip/well calibration]
-4. If the calibration is correct you can click on save button to confirm that container calibration point. You can skip step 5-6 and skip to step 7. 
 
+If the calibration is correct you can click on save button to confirm that container calibration point. You can skip step 4-5 and skip to step 6.
 
-5. Use the arrows buttons on UI to control the movement of the arm.
-6. Click on save button once calibration is complete. 
+4. Use the arrows buttons on UI to control the movement of the arm.
+5. Click on save button once calibration is complete. 
 [Do note: If the movement is not corresponding to command, you may have hit limit of the robot. You would need to click on home to reset and produce from step 3 again] 
-7. This process is require to be completed for all loaded containers to ensure calibration is properly store for protocol stage. 
+
+6. This process is require to be completed for all loaded containers to ensure calibration is properly store for protocol stage. 
