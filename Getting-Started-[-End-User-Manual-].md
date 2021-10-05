@@ -60,7 +60,7 @@ Please note: The default configuration of the pipette is below parameters with a
 
 # How to Calibrate Pipette
 
-Calibration of the pipette is vital process 
+Calibration of the pipette is vital process [This step is option as this should be setup already by lab techs]
 
 1. Select "Step 3 Calibrate Pipette Tab"
 2. Select “File - Connections Options”
@@ -70,7 +70,10 @@ Calibration of the pipette is vital process
 ![321ff8a9a4164a852aad40e046727c97.png](https://github.com/skydivercactus/simpletrons/blob/master/docs/images/d93b50c6150d48ccb0880b7308796afa.png)
 
 4. Click on the drop down to calibrate (Pipette B [Left Pipette Axis] and Pipette A [Right Pipette Axis])
-5. Click on home icon to ensure you are calibrating the correct pipette. 
-6. Adjust the calibration position using Up / Down arrows. You can use the slider to increase the movement speed. 
-7. Save the calibration once position is correct. 
-8. Continue to calibrate the remaining positions \[top, button, blow\_out, drop\_tip\]
+5. Click on gear icon to ensure you are calibrating the correct pipette, go through all the position to check if they are correct. 
+6. If all the calibration is correct can you skip step 7-9
+
+If the calibration seem incorrect, you can attempt to calibrate using below step or lodge a request for Lab tech to re-calibrate the pipettes. 
+7. Adjust the calibration position using Up / Down arrows. You can use the slider to increase the movement speed. 
+8. Save the calibration once position is correct. 
+9. Continue to calibrate the remaining positions \[top, button, blow\_out, drop\_tip\]
