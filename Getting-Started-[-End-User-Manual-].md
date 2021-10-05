@@ -23,7 +23,7 @@ This Guide is only applicable for setup running Raspberry Pi Os.
 
 ![](https://github.com/skydivercactus/simpletrons/blob/dev/docs/images/Raspberry%20PI%20Desktop.png)
 
-1. Click on the terminal icon in the tool bar. ![](https://github.com/skydivercactus/simpletrons/blob/dev/docs/images/firefox_yCie7nThp5.png)
+1. Click on the terminal icon in the top tool bar. ![](https://github.com/skydivercactus/simpletrons/blob/dev/docs/images/firefox_yCie7nThp5.png)
 2. In the black terminal window, please type in `cd simpletrons` . You should see file directory change to showing you're simpletrons folder as shown below. [As shown in below photo]
 
 ![](https://github.com/skydivercactus/simpletrons/blob/dev/docs/images/totermw_wQGUXC40nC.png)
