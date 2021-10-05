@@ -77,3 +77,19 @@ If the calibration seem incorrect, you can attempt to calibrate using below step
 7. Adjust the calibration position using Up / Down arrows. You can use the slider to increase the movement speed. 
 8. Save the calibration once position is correct. 
 9. Continue to calibrate the remaining positions \[top, button, blow\_out, drop\_tip\]
+
+# How to Calibrate Containers
+
+Note: Calibration point is first well or tip on the rack, in most step should be bottom left corner. 
+
+1. Select the desire pipette and corresponding container to calibrate with. 
+
+2. Click on the home button to confirm robot is homed correctly.
+3. Click on gear icon to move to calibration point to check if software pre-programmed calibration point is correct. [Note: in graphic ui hint for difference between tip/well calibration]
+4. If the calibration is correct you can click on save button to confirm that container calibration point. You can skip step 5-6 and skip to step 7. 
+
+
+5. Use the arrows buttons on UI to control the movement of the arm.
+6. Click on save button once calibration is complete. 
+[Do note: If the movement is not corresponding to command, you may have hit limit of the robot. You would need to click on home to reset and produce from step 3 again] 
+7. This process is require to be completed for all loaded containers to ensure calibration is properly store for protocol stage. 
