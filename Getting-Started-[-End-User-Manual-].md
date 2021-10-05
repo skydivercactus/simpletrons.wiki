@@ -80,6 +80,7 @@ Please note: The default configuration of the pipette is below parameters with a
 2. Setup parameters for your pipette 
 3. Double check tip and trash tip is selected
 4. Save the pipette
+
 ![](https://github.com/skydivercactus/simpletrons/blob/dev/docs/images/python_e1NXU1NBMW.png)
 
 # How to Calibrate Pipette
