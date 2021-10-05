@@ -73,6 +73,9 @@ Calibration of the pipette is vital process [This step is option as this should 
 5. Click on gear icon to ensure you are calibrating the correct pipette, go through all the position to check if they are correct. 
 6. If all the calibration is correct can you skip step 7-9
 
+
+![](https://github.com/skydivercactus/simpletrons/blob/dev/docs/images/python_dui6HQZFAl.png)
+
 If the calibration seem incorrect, you can attempt to calibrate using below step or lodge a request for Lab tech to re-calibrate the pipettes. 
 7. Adjust the calibration position using Up / Down arrows. You can use the slider to increase the movement speed. 
 8. Save the calibration once position is correct. 
@@ -85,6 +88,10 @@ Note: Calibration point is first well or tip on the rack, in most step should be
 1. Select the desire pipette and corresponding container to calibrate with. 
 
 2. Click on the home button to confirm robot is homed correctly.
+
+
+![](https://github.com/skydivercactus/simpletrons/blob/dev/docs/images/python_FaCqP0ht43.png)
+
 3. Click on gear icon to move to calibration point to check if software pre-programmed calibration point is correct. [Note: in graphic ui hint for difference between tip/well calibration]
 
 If the calibration is correct you can click on save button to confirm that container calibration point. You can skip step 4-5 and skip to step 6.
