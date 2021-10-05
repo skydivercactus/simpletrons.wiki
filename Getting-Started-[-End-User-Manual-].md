@@ -63,7 +63,7 @@ Please note: The default configuration of the pipette is below parameters with a
 Calibration of the pipette is vital process [This step is option as this should be setup already by lab techs]
 
 1. Select "Step 3 Calibrate Pipette Tab"
-2. Select “File - Connections Options”
+2. Select “Robot - Connections Options”
 3. Select Connect > Reset > Home [If you don't see the robot move/home back to top right back corner. Click on Manual Connection and > Reset > Home] 
 
 
