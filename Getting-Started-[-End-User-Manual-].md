@@ -51,11 +51,35 @@ This can editable by the tech within the `main.py` function.
 
 
 # Create Pipette (Pipette Setup)
+After setting up workspace for you tip/trash rack. You need to setup this tip rack/trash if you wish to use pick up tip/return tip/trash tip options. 
 
-Please note: The default configuration of the pipette is below parameters with a tip rack and shared trash. If you setup varies please use the setup tool to create your custom pipette. If you are Tech, please refer to [ Default Pipette Setup ] to save your pipette parameters. 
+
+Please note: The default configuration of the pipette is below parameters with a tip rack and shared trash. If you setup varies please use the setup tool to create your custom pipette. If you are Tech, please refer to [ Default Pipette Setup ] to save your pipette parameters.
+
+**Axis B (Left)**
+* 1000ul Pipette
+* Max Volume: 1000ul
+* Min Volume: 100ul
+* Speed: 600 Aspirate , 800 Dispense
+* Channel: 1
+* Default Tip Racks [A2 Location]
+* Default Tip Bin [B2 Location] - Shared Bin
 
 
-1. After setting up workspace for you tip/trash rack. You need to setup this tip rack/trash if you wish to use pick up tip/return tip/trash tip options. 
+**Axix A(Right)**
+* 100ul Pipette
+* Max Volume: 1000ul
+* Min Volume: 100ul
+* Speed: 600 Aspirate , 800 Dispense
+* Channel: 1
+* Default Tip Racks [A3 Location]
+* Default Tip Bin [B2 Location] - Shared Bin
+
+
+1. Select the desire axis corresponding to left and right pipette on the OT-1. 
+2. Setup parameters for your pipette 
+3. Double check tip and trash tip is selected
+4. Save the pipette
 ![](https://github.com/skydivercactus/simpletrons/blob/dev/docs/images/python_e1NXU1NBMW.png)
 
 # How to Calibrate Pipette
