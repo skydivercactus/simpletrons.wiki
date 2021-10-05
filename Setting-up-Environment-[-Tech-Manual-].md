@@ -81,6 +81,30 @@ It would require you to edit moduleCommand.py.
 4. Save the file and try running software by entering `python3 main.py`
 
 
+# How to update software?
+
+To grab the latest public release please perform below steps via command terminal in folder of Simpletrons 
+
+1. `git pull`
+
+
+If any error occurs please perform below, do note this will change any code modification you have added. 
+
+1. `git reset --hard`
+2. `git checkout master`
+3. `git pull`
+
+
+# How to switch software development channels/versions? 
+
+Do you want to use latest dev build of software? Please note this will overwrite any changes you have made to the code. 
+
+1. `git reset --hard`
+2. `git checkout dev` or replace `dev` what select channel/version you wish. 
+3. `git pull`
+
+
+
 # Code Errors & FAQ
 
 
