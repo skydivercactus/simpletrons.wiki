@@ -70,6 +70,9 @@ After setting up workspace for you tip/trash rack. You need to setup this tip a 
 
 Please note: The default configuration of the pipette is below parameters with a tip rack and shared trash. If you setup varies please use the setup tool to create your custom pipette. If you are Tech, please refer to [ Default Pipette Setup ] to save your pipette parameters.
 
+<details>
+  <summary>Default Pipette Setup</summary>
+
 **Axis B (Left)**
 * 1000ul Pipette
 * Max Volume: 1000ul
@@ -89,6 +92,7 @@ Please note: The default configuration of the pipette is below parameters with a
 * Default Tip Racks [A3 Location]
 * Default Tip Bin [B2 Location] - Shared Bin
 
+</details>
 
 1. Select the desire axis corresponding to left and right pipette on the OT-1. 
 2. Setup parameters for your pipette 
