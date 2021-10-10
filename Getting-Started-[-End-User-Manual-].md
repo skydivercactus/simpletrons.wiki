@@ -39,6 +39,8 @@ This Guide is only applicable for setup running Raspberry Pi Os.
 
 ![](https://github.com/skydivercactus/simpletrons/blob/dev/docs/images/python_YUwSVq3gs1.png)
 
+Note: Program cannot be closed, if closed calibration of containers or protocol will be lost. [ Importing Protocol / Calibration is not supported yet ]. Exporting Protocol is currently available via protocol File - Export Protocol. 
+
 # Setup Workspace (Containers Setup)
 
 Please Note: The current pre-load workspace is based off configuration below. 
@@ -103,7 +105,7 @@ Please note: The default configuration of the pipette is below parameters with a
 
 # How to Calibrate Pipette
 
-Calibration of the pipette is vital process [This step is option as this should be setup already by lab techs]
+Calibration of the pipette is vital process [This step is optional as this should be setup already by lab techs] You can still use below step to double check calibration setting. 
 
 1. Select "Step 3 Calibrate Pipette Tab"
 2. Select “Robot - Connections Options”
@@ -113,34 +115,44 @@ Calibration of the pipette is vital process [This step is option as this should 
 ![321ff8a9a4164a852aad40e046727c97.png](https://github.com/skydivercactus/simpletrons/blob/master/docs/images/d93b50c6150d48ccb0880b7308796afa.png)
 
 4. Click on the drop down to calibrate (Pipette B [Left Pipette Axis] and Pipette A [Right Pipette Axis])
-5. Click on gear icon to ensure you are calibrating the correct pipette, go through all the position to check if they are correct. 
-6. If all the calibration is correct can you skip step 7-9
+5. Click on drop down position to check calibration for top position for selected Pipette. 
+6. Click on gear icon[You should see the pipette go to selected position], go through all the position to check if they are correct. 
+7. If all the calibration is correct can you skip step 8-10
 
 
 ![](https://github.com/skydivercactus/simpletrons/blob/dev/docs/images/python_dui6HQZFAl.png)
 
 If the calibration seem incorrect, you can attempt to calibrate using below step or lodge a request for Lab tech to re-calibrate the pipettes. 
-7. Adjust the calibration position using Up / Down arrows. You can use the slider to increase the movement speed. 
-8. Save the calibration once position is correct. 
-9. Continue to calibrate the remaining positions \[top, button, blow\_out, drop\_tip\]
+8. Adjust the calibration position using Up / Down arrows. You can use the slider to increase the movement speed. 
+9. Save the calibration once position is correct. 
+10. Continue to calibrate the remaining positions \[top, button, blow\_out, drop\_tip\]
 
 # How to Calibrate Containers
 
-Note: Calibration point is first well or tip on the rack, in most step should be bottom left corner. 
+Note: Calibration point is first well or tip on the rack, in most setup should be bottom left corner. 
 
-1. Select the desire pipette and corresponding container to calibrate with. 
+1. Select the desire pipette and corresponding container to calibrate with in drop down. 
 
-2. Click on the home button to confirm robot is homed correctly.
+2. Click on the home button to confirm robot is homed correctly before proceeding to next step. 
 
 
 ![](https://github.com/skydivercactus/simpletrons/blob/dev/docs/images/python_FaCqP0ht43.png)
 
-3. Click on gear icon to move to calibration point to check if software pre-programmed calibration point is correct. [Note: in graphic ui hint for difference between tip/well calibration]
+3. Click on gear icon to move to calibration point to check if software pre-programmed calibration point is correct. 
+[Note: in graphic ui hint for difference between tip/well calibration]
 
-If the calibration is correct you can click on save button to confirm that container calibration point. You can skip step 4-5 and skip to step 6.
+4. Click on the save button if calibration is correct. If not use the keypad to move to correct calibration location and press save. 
+[Hint: Calibrate Tip-Track First, once tip is pickup you can calibrate the remaining of the containers]
+[Hint: Use the gear icon to check if calibration has been saved successfully.]
 
-4. Use the arrows buttons on UI to control the movement of the arm.
-5. Click on save button once calibration is complete. 
+5. Go ahead and calibrate all the loaded containers. 
+
 [Do note: If the movement is not corresponding to command, you may have hit limit of the robot. You would need to click on home to reset and produce from step 3 again] 
 
-6. This process is require to be completed for all loaded containers to ensure calibration is properly store for protocol stage. 
+6. This process is require to be completed for all loaded containers to ensure calibration is properly stored for protocol stage. 
+
+# How to program a protocol [Simple Transfer]
+
+This is a simple transfer function, transfer one set volume from one well cell to another. It can be on same well plate or into a different well plat in a different location. 
+
+1. Select 
