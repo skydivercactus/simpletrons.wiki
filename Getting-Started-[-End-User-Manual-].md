@@ -1,8 +1,10 @@
 # Basic Information
 
-All OT-1 is require to be calibrate to ensure accuracy of the pipeting robot. This process is REQUIRED to be complete for each new container in the program. You are require to use builtin calibration application to ensure calibration are correctly configured for you custom or pre-defined containers. 
+Calibration of the container is require to be calibrate performed before each protocol. Pipette calibration should have been performed by technician. If you have any custom containers, please contact technician for assistance but most common containers should be available in drop down menu. 
 
-Please note, during normal protocol running process, the robot will travel to each first well to confirm the calibration is correct. If you notice the travel location is incorrect, stop the protcol and restart the calibration. 
+
+Please note, during normal protocol running process, the robot will travel to each first well to confirm the calibration is correct. If you notice the travel location is incorrect, stop the protocol and restart the calibration. 
+
 
 Additional Documentations
 
@@ -14,6 +16,7 @@ Workspace Reference:
 <img src="https://github.com/skydivercactus/simpletrons/blob/master/docs/images/e17a72de9ca94c739ea3faaf78acb5a6.png" alt="DeckMapEmpty.png" width="509" height="454" class="jop-noMdConv">
 
 Note: D and E Columns is consumed by heater elements and storage robotic, please ensure calibration is correct if you are using this components. 
+Note: Row 3 is not usable in QUT setup due to configuration of the hardware
 
 
 # Starting Graphical Interface (Simpletrons) 
@@ -24,7 +27,7 @@ This Guide is only applicable for setup running Raspberry Pi Os.
 ![](https://github.com/skydivercactus/simpletrons/blob/dev/docs/images/Raspberry%20PI%20Desktop.png)
 
 1. Click on the terminal icon in the top tool bar. ![](https://github.com/skydivercactus/simpletrons/blob/dev/docs/images/firefox_yCie7nThp5.png)
-2. In the black terminal window, please type in `cd simpletrons` . You should see file directory change to showing you're simpletrons folder as shown below. [As shown in below photo]
+2. In the black terminal window, please type in `cd simpletrons` and press enter. You should see file directory change to showing you're simpletrons folder as shown below. [As shown in below photo]
 
 ![](https://github.com/skydivercactus/simpletrons/blob/dev/docs/images/totermw_wQGUXC40nC.png)
 
@@ -40,6 +43,17 @@ This Guide is only applicable for setup running Raspberry Pi Os.
 
 Please Note: The current pre-load workspace is based off configuration below. 
 This can editable by the tech within the `main.py` function. 
+
+<details>
+  <summary>Default Container</summary>
+
+* Tip Rack 1000ul (Location: A2)
+* 24 Well Plate (Location: A1)
+* 48 Well Plate (Location: B1)
+* Tip Trash (Location: B2)
+
+
+</details>
 
 1. Using the drop down menu to select the container that is present on the workspace for you protocol. 
 
