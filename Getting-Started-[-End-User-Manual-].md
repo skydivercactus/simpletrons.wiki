@@ -155,4 +155,16 @@ Note: Calibration point is first well or tip on the rack, in most setup should b
 
 This is a simple transfer function, transfer one set volume from one well cell to another. It can be on same well plate or into a different well plat in a different location. 
 
-1. Select 
+1. Select File - New Protocol
+2. Select Simple Transfer Under Shortcut Dropdown
+3. Select a Pipette 
+4. Set a Name for the step or leave it blank
+5. Set a Friendly for this step or leave it blank
+6. Enter a Transfer Volume
+7. Select a Aspirate Container in dropdown
+8. Enter desire aspirate cell
+9. Select a Dispense Container in dropdown
+10. Select a Dispense Container in dropdown
+11. Click on the save button to save step
+12. Repeat this process for the next step. 
+13. Once full protocol is ready, click on File - Start Protocol
