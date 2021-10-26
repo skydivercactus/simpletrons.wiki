@@ -108,9 +108,8 @@ Please note: The default configuration of the pipette is below parameters with a
 Calibration of the pipette is vital process [This step is optional as this should be setup already by lab techs] You can still use below step to double check calibration setting. 
 
 1. Select "Step 3 Calibrate Pipette Tab"
-2. Select “Robot - Connections Options”
-3. Select Connect > Reset > Home [If you don't see the robot move/home back to top right back corner. Click on Manual Connection and > Reset > Home] 
-
+2. Select “Connection To Robot” Under Movement Slider
+3. Select Connect > Reset > Home [If you don't see the robot move/home back to top right back corner. Try on Manual Connection and > Reset > Home] 
 
 ![321ff8a9a4164a852aad40e046727c97.png](https://github.com/skydivercactus/simpletrons/blob/master/docs/images/d93b50c6150d48ccb0880b7308796afa.png)
 
@@ -155,8 +154,10 @@ Note: Calibration point is first well or tip on the rack, in most setup should b
 
 This is a simple transfer function, transfer one set volume from one well cell to another. It can be on same well plate or into a different well plat in a different location. 
 
+Note: Ensure you have setup workspace with require labware/pipette and calibration of container is performed. 
+
 1. Select File - New Protocol
-2. Select Simple Transfer Under Shortcut Dropdown
+2. Select "Simple Transfer" Under Shortcut Dropdown
 3. Select a Pipette 
 4. Set a Name for the step or leave it blank
 5. Set a Friendly for this step or leave it blank
@@ -164,7 +165,42 @@ This is a simple transfer function, transfer one set volume from one well cell t
 7. Select a Aspirate Container in dropdown
 8. Enter desire aspirate cell
 9. Select a Dispense Container in dropdown
-10. Select a Dispense Container in dropdown
+10. Enter desire dispense cell
 11. Click on the save button to save step
 12. Repeat this process for the next step. 
 13. Once full protocol is ready, click on File - Start Protocol
+
+# How to program a protocol [One to Many Transfer]
+
+This is a simple one to many function, transfer one set volume from one container column or row. It can be save plate or different.
+
+Note: Ensure you have setup workspace with require labware/pipette and calibration of container is performed. 
+
+1. Select File - New Protocol
+2. Select "One to Many" Under Shortcut Dropdown
+3. Select a Pipette 
+4. Set a Name for the step or leave it blank
+5. Set a Friendly for this step or leave it blank
+6. Enter a Transfer Volume
+7. Select a aspirate Container in dropdown
+8. Enter desire aspirate cell
+9. Select a dispense Container in dropdown
+10. Enter desire dispense row (number) or a column (Alphabet)
+11. Click on the save button to save step
+12. Repeat this process for the next step. 
+13. Once full protocol is ready, click on File - Start Protocol
+
+# How to export a protocol
+1. After creating the desire protocol, in the protocol UI select "File -- Export Protocol" in title menu 
+2. Enter a name if you wish to save the protocol as.
+3. Click on the save.
+
+[Protocol are save by default in folder export in simpletrons folder]. 
+
+# How to import a protocol
+
+1. Start the application as usual via command line. [[More Info](https://github.com/skydivercactus/simpletrons/wiki/Getting-Started-%5B-End-User-Manual-%5D#setup-workspace-containers-setup)]
+2. Select File - Import Protocol
+3. Use the file browser and select the desire protcol .db you wish to import. 
+4. Click on start on popup window to start loaded protocol.
+
