@@ -176,3 +176,16 @@ This error is commonly occurs if robot arm travel outside it limits during calib
 To reset the robot, please click on robot drop down and click on "home printer" and you can go back to calibrate or run protocol. 
 
 Note: This should not occurs during protocol run unless you have setup the calibration incorrectly. If this happen, please re-run calibration of the containers.   
+
+
+## Export Fail/Error
+
+Please ensure there is export folder in root directory of the software
+
+## Import Failed or Imported protocol is not running.
+
+It may be imported protocol is on older version and require manual database edit to support new software.
+
+It may be exported is corrupted or missing calibration data or protocol data. 
+
+To fix this issue, the best option is to see if other protocol have similar issue. If so, it may be software issue and you may need to update. 
