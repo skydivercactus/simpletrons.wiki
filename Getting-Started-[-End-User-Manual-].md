@@ -157,7 +157,7 @@ This is a simple transfer function, transfer one set volume from one well cell t
 Note: Ensure you have setup workspace with require labware/pipette and calibration of container is performed. 
 
 1. Select File - New Protocol
-2. Select "Simple Transfer" Under Shortcut Dropdown
+2. Select "Simple Transfer" Under Shortcut dropdown
 3. Select a Pipette 
 4. Set a Name for the step or leave it blank
 5. Set a Friendly for this step or leave it blank
@@ -177,7 +177,7 @@ This is a simple one to many function, transfer one set volume from one containe
 Note: Ensure you have setup workspace with require labware/pipette and calibration of container is performed. 
 
 1. Select File - New Protocol
-2. Select "One to Many" Under Shortcut Dropdown
+2. Select "One to Many" Under Shortcut dropdown
 3. Select a Pipette 
 4. Set a Name for the step or leave it blank
 5. Set a Friendly for this step or leave it blank
@@ -199,8 +199,8 @@ Note: Ensure you have setup workspace with require labware/pipette and calibrati
 
 # How to import a protocol
 
-1. Start the application as usual via command line. [[More Info](https://github.com/skydivercactus/simpletrons/wiki/Getting-Started-%5B-End-User-Manual-%5D#setup-workspace-containers-setup)]
+1. Start the application as usual via command line. [[More Info](https://github.com/skydivercactus/simpletrons/wiki/Getting-Started-%5B-End-User-Manual-%5D#starting-graphical-interface-simpletrons)]
 2. Select File - Import Protocol
-3. Use the file browser and select the desire protcol .db you wish to import. 
+3. Use the file browser and select the desire protocol .db you wish to import. 
 4. Click on start on popup window to start loaded protocol.
 
