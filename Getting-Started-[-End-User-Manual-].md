@@ -170,6 +170,8 @@ Note: Ensure you have setup workspace with require labware/pipette and calibrati
 12. Repeat this process for the next step. 
 13. Once full protocol is ready, click on File - Start Protocol
 
+![](https://github.com/skydivercactus/simpletrons/blob/dev/docs/images/python_C2NTyfbjat.png)
+
 # How to program a protocol [One to Many Transfer]
 
 This is a simple one to many function, transfer one set volume from one container column or row. It can be save plate or different.
@@ -189,6 +191,8 @@ Note: Ensure you have setup workspace with require labware/pipette and calibrati
 11. Click on the save button to save step
 12. Repeat this process for the next step. 
 13. Once full protocol is ready, click on File - Start Protocol
+
+![](https://github.com/skydivercactus/simpletrons/blob/dev/docs/images/python_zwlbZlKHCS.png)
 
 # How to export a protocol
 1. After creating the desire protocol, in the protocol UI select "File -- Export Protocol" in title menu 
