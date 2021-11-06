@@ -122,6 +122,7 @@ Calibration of the pipette is vital process [This step is optional as this shoul
 ![](https://github.com/skydivercactus/simpletrons/blob/dev/docs/images/python_dui6HQZFAl.png)
 
 If the calibration seem incorrect, you can attempt to calibrate using below step or lodge a request for Lab tech to re-calibrate the pipettes. 
+
 8. Adjust the calibration position using Up / Down arrows. You can use the slider to increase the movement speed. 
 9. Save the calibration once position is correct. 
 10. Continue to calibrate the remaining positions \[top, button, blow\_out, drop\_tip\]
