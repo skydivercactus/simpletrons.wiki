@@ -197,10 +197,10 @@ Note: Ensure you have setup workspace with require labware/pipette and calibrati
 
 # How to export a protocol
 1. After creating the desire protocol, in the protocol UI select "File -- Export Protocol" in title menu 
-2. Enter a name if you wish to save the protocol as.
+2. Enter a name if you wish to saved the protocol as.
 3. Click on the save.
 
-[Protocol are save by default in folder export in simpletrons folder]. 
+[Protocol is save by default in folder export in simpletrons folder]. 
 
 # How to import a protocol
 
