@@ -1,6 +1,6 @@
 # Basic Information
 
-Calibration of the container is require to be calibrate performed before each protocol. Pipette calibration should have been performed by technician. If you have any custom containers, please contact technician for assistance but most common containers should be available in drop down menu. 
+Calibration of the container is required to be calibrate performed before each protocol. Pipette calibration should have been performed by technician. If you have any custom containers, please contact technician for assistance but most common containers should be available in drop down menu. 
 
 
 Please note, during normal protocol running process, the robot will travel to each first well to confirm the calibration is correct. If you notice the travel location is incorrect, stop the protocol and restart the calibration. 
