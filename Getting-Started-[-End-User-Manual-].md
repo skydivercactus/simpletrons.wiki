@@ -187,7 +187,7 @@ Note: Ensure you have setup workspace with require labware/pipette and calibrati
 7. Select a aspirate Container in dropdown
 8. Enter desire aspirate cell
 9. Select a dispense Container in dropdown
-10. Enter desire dispense row (number) or a column (Alphabet)
+10. Enter desire dispense row (number[1-12]) or a column (Alphabet [A-Z] )
 11. Click on the save button to save step
 12. Repeat this process for the next step. 
 13. Once full protocol is ready, click on File - Start Protocol
